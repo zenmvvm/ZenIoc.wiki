@@ -5,6 +5,8 @@
 * [Configure Settings](https://github.com/zenmvvm/ZenIoc/wiki#configure-settings)
 * [Named Containers](https://github.com/zenmvvm/ZenIoc/wiki#named-containers)
 
+[Why Di?](https://github.com/zenmvvm/ZenIoc/wiki/Why-Di%3F)
+
 [Registration](https://github.com/zenmvvm/ZenIoc/wiki/Registration)
 
 * [Basic Registration](https://github.com/zenmvvm/ZenIoc/wiki/Registration#basic-registration)
